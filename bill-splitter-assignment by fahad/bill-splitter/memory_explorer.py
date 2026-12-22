@@ -53,3 +53,4 @@ del second
 collected = gc.collect()
 print(collected >= 0)  # Prediction: True; the exact collected count may vary
 print("Memory exploration complete.")
+# This file demonstrates Python memory management and object identity.
