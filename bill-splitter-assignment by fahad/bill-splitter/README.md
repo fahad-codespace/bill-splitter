@@ -115,3 +115,4 @@ git push -u origin main
 Replace `YOUR-USERNAME` with your actual GitHub username.
 
 **Submission:** Copy your public repository URL and submit it with the predictions and E1–E4 answers.
+This project demonstrates accurate bill splitting using Python Decimal and Fraction.
