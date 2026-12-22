@@ -89,3 +89,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+# Bill splitting uses Decimal to avoid floating-point money errors.
